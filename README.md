@@ -1,8 +1,11 @@
-# MPC balancer
+# ProxQP balancer
 
-Model predictive controller used in the real-robot experiments of [PROXQP: an Efficient and Versatile Quadratic Programming Solver for Real-Time Robotics Applications and Beyond](https://inria.hal.science/hal-04198663v2).
+[![paper](https://img.shields.io/badge/paper-hal--04198663-b31b1b.svg)](https://inria.hal.science/hal-04198663v2/document)
+[![upkie](https://img.shields.io/badge/upkie-5.1.0-cyan)](https://github.com/upkie/upkie/tree/v5.1.0)
 
-This is an archival repository: the code here matches the one used in the experiments of the paper. Check out the [MPC balancer](https://github.com/upkie/mpc_balancer) for future developments, bug fixes and support.
+Model predictive controller used in the real-robot experiments of [ProxQP: an Efficient and Versatile Quadratic Programming Solver for Real-Time Robotics Applications and Beyond](https://inria.hal.science/hal-04198663v2).
+
+This is an archival repository: the code here matches the one used in the experiments of the paper. You can also check out Upkies' [MPC balancer](https://github.com/upkie/mpc_balancer) for future developments.
 
 ## Installation
 
@@ -46,17 +49,19 @@ import hpipm_python.common as hpipm
 
 ## Usage
 
-To run in simulation, clone the [upkie](https://github.com/upkie/upkie) repository and run:
+Start a physics simulation by running the following script:
 
 ```console
 ./start_simulation.sh
 ```
 
-Activate your conda environment and run the agent by:
+You can then activate your conda environment and run the agent by:
 
 ```console
 python proxqp_balancer.py
 ```
+
+Click on the robot in the simulation window to apply external forces.
 
 ## Citation
 
