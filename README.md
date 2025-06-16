@@ -68,13 +68,12 @@ Click on the robot in the simulation window to apply external forces.
 If you use ProxQP or code from this repository in your works, please cite it as follows:
 
 ```bibtex
-@unpublished{bambade2023proxqp,
-    title = {{PROXQP: an Efficient and Versatile Quadratic Programming Solver for Real-Time Robotics Applications and Beyond}},
-    author = {Bambade, Antoine and Schramm, Fabian and Kazdadi, Sarah El and Caron, St{\'e}phane and Taylor, Adrien and Carpentier, Justin},
-    url = {https://inria.hal.science/hal-04198663},
-    note = {working paper or preprint},
-    year = {2023},
-    month = Sep,
+@article{bambade2025tro,
+  title = {{ProxQP: an Efficient and Versatile Quadratic Programming Solver for Real-Time Robotics Applications and Beyond}},
+  author = {Bambade, Antoine and Schramm, Fabian and Kazdadi, Sarah El and Caron, St{\'e}phane and Taylor, Adrien and Carpentier, Justin},
+  year = {2025},
+  url = {https://inria.hal.science/hal-04198663},
+  doi = {10.1109/TRO.2025.3577107},
 }
 ```
 
