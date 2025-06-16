@@ -79,4 +79,8 @@ If you use ProxQP or code from this repository in your works, please cite it as 
 
 ## See also
 
+- [HPIPM](https://github.com/giaf/hpipm): an interior-point method solver for dense convex quadratic programs.
 - [MPC balancer](https://github.com/upkie/mpc_balancer): where future development on this code will happen.
+- [ProxSuite](https://github.com/Simple-Robotics/proxsuite): where the paper's C++ implementation of ProxQP resides.
+- [QPALM](https://github.com/kul-optec/QPALM): another proximal augmented-Lagrangian solver for convex and nonconvex quadratic programs.
+- [Upkie](https://github.com/upkie/upkie): open-source wheeled biped robots this code was developed for.
